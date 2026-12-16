@@ -320,6 +320,7 @@ ${utmData.current.ad ? `\n*Vengo del anuncio:* ${utmData.current.ad}` : ""}
                     <option value="" disabled>
                       Selecciona una opción
                     </option>
+                    <option value="Padre">Padre</option>
                     <option value="Docente">Docente</option>
                     <option value="Directivo">Directivo</option>
                   </select>
